@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-blue-50 dark:bg-gray-900 text-gray-800 dark:text-gray-100 transition-all duration-300;
+  }
+}
+
+@layer components {
+  .form-input {
+    @apply w-full px-4 py-3 border border-blue-200 dark:border-gray-600 rounded-xl focus:ring-2 focus:ring-blue-400 focus:border-transparent transition-all duration-300 bg-white dark:bg-gray-800 text-gray-800 dark:text-gray-100 placeholder-blue-400 dark:placeholder-gray-400 shadow-sm hover:shadow-md focus:shadow-lg;
+  }
+  
+  .btn-primary {
+    @apply w-full bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-bold py-3 px-6 rounded-xl transition-all duration-300 shadow-lg hover:shadow-xl;
+  }
+  
+  .btn-secondary {
+    @apply bg-blue-100 dark:bg-gray-700 hover:bg-blue-200 dark:hover:bg-gray-600 text-blue-700 dark:text-gray-300 font-medium py-2 px-4 rounded-lg transition-all duration-300 hover:shadow-md;
+  }
+  
+  .tab-active {
+    @apply bg-gradient-to-r from-blue-500 to-blue-600 text-white font-bold shadow-lg;
+  }
+  
+  .tab-inactive {
+    @apply bg-blue-100 dark:bg-gray-700 text-blue-700 dark:text-gray-300 hover:bg-blue-200 dark:hover:bg-gray-600 transition-all duration-300;
+  }
+  
+  .card-hover {
+    @apply hover:shadow-2xl hover:-translate-y-1 transition-all duration-500;
+  }
+  
+  .input-focus {
+    @apply focus:ring-2 focus:ring-blue-400 focus:border-transparent focus:shadow-lg;
+  }
+}
