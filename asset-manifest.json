@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Ubuy-Form/static/css/main.b3bd8037.css",
+    "main.js": "/Ubuy-Form/static/js/main.2e0c905a.js",
+    "index.html": "/Ubuy-Form/index.html",
+    "main.b3bd8037.css.map": "/Ubuy-Form/static/css/main.b3bd8037.css.map",
+    "main.2e0c905a.js.map": "/Ubuy-Form/static/js/main.2e0c905a.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b3bd8037.css",
+    "static/js/main.2e0c905a.js"
+  ]
+}
